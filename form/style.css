@@ -12,14 +12,15 @@
 }
  
 #content{
-    float: right;
     background-color: blue;
     width: 90%;
     height: 100vh;
 }
-  
+  iframe {
+    width: 100%;
+    height: 100vh;
 
-
+}
 
 #sidebar ul li a{
     text-decoration: none;
@@ -28,9 +29,4 @@
 #sidebar ul li{
     padding: 10px;
     
-}
-
-iframe {
-    width: 100%;
-    height: 100vh;
 }
