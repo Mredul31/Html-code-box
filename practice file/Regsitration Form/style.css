@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+} 
+body{
+  background-color: red;
+}
+#textfield{
+    background-color: brown;
+}
+input[type=password]{
+    background-color: blue;
+}
+
+input[type=password]{
+    background-color: green;
+}
+#textarea{
+    background-color: blue;
+}
+#dob{
+    background-color: blueviolet;
+}
+#a{
+    background-color: chartreuse;
+}
+#b{
+    background-color: cornflowerblue;
+}
+#male{
+    background-color: darkorange;
+}
