@@ -31,23 +31,25 @@ nav {
 }
 
 #menu {
-    margin-left:auto;
+    margin-left: auto;
 }
 
 #menu ul li {
-   list-style:none;
+    list-style: none;
 }
 
 #menu ul li a {
     text-decoration: none;
-    color:blue;
+    color: blue;
     transition: 0.3s;
 
 }
-#menuli a:hover{
-background-color: blanchedalmond;
-color: cadetblue;
-border: radius 10px;;
+
+#menu li a:hover {
+    background-color: blanchedalmond;
+    color: cadetblue;
+    border: radius 10px;
+    ;
 }
 
 
