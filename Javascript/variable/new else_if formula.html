@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <span id="result"></span>
+    <script>
+        let userinput = prompt('Enter a number')
+        if (userinput < 18 || userinput >= 100) {
+            document.getElementById('result').innerHTML = "Not Eligible for vote"
+        }
+
+        else if (userinput >= 18) {
+            document.getElementById('result').innerHTML = "Eligible for vote"
+        }
+        else if (userinput <= 99) {
+            document.getElementById('result').innerHTML = "Eligible for vote"
+           
+        }
+
+    </script>
+</body>
+
+</html>
