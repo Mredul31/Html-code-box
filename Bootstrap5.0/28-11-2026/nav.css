@@ -1,0 +1,51 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#header {
+    float: right;
+    width: 10%;
+    height: 100vh;
+    background-color: aqua;
+    margin: 10px;
+}
+
+#content {
+    float: right;
+    width: 80%;
+    height: 100vh;
+    background-color: none;
+}
+
+#menu {
+    float: right;
+    width: 80%;
+    height: 100vh;
+    background-color: aqua;
+}
+
+#menu ul {
+    transition: 0.3s;
+}
+
+#menu ul li {
+    float: left;
+    display: flex;
+    text-decoration: none;
+
+}
+
+#menu ul li a {
+    padding: 10px;
+}
+
+#nav {
+    float: left;
+    width: 10px;
+    height: 100%;
+    background-color: brown;
+}
+
+#menu ul li a:hover {}
