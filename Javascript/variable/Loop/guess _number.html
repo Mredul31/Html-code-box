@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        let guessNumber = parseInt(Math.random() * 10);   // parent sudhu purno sonkha print korbe ,,kono decimal asbena
+        let chance = 1;
+        let flag = true;     // flag ekta variable
+
+        while (chance <= 3) {
+            let userInput = Number(prompt("Enter your guess number"));
+
+
+            if (guessNumber == userInput) {
+                document.write("COngrations,You win");
+                flag = false
+                break;
+
+
+            }
+
+
+            chance++
+
+
+
+
+        }
+
+        if (flag) {
+            document.write("Sorry Better luck next time.<br>");
+            document.write("There no guess was " + guessNumber);
+        }
+
+
+    </script>
+</body>
+
+</html>
