@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 
 <body>
@@ -20,9 +24,14 @@
         <button id="doMul" style="background-color: #cc80cc;" onclick="doMul()">x</button>
         <button id="div" style="background-color: blue;" onclick="doDiv()">/</button>
         <button id="div" style="background-color:aqua;" onclick="doper()">%</button><br>
-        <hr>
+        <button id="div" style="background-color:#cc80cc;" onclick="dosquare()">X <sup>X</sup>
+            <button id="div" style="background-color:#cc80cc;" onclick="doroot()"><i
+                    class="fa-solid fa-square-root-variable"></i>
 
-        <label for=""><b>result:</b></label><span id="result">0</span>
+            </button><br>
+            <hr>
+
+            <label for=""><b>result:</b></label><span id="result">0</span>
 
     </div>
     <script>
@@ -59,6 +68,20 @@
             let n1 = Number(document.getElementById('number1').value);
             let n2 = Number(document.getElementById('number2').value);
             let result = n1 * n2 / 100;
+            document.getElementById('result').innerHTML = result;
+        }
+        function dosquare() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = Math.pow(n1, n2)
+            document.getElementById('result').innerHTML = result;
+        }
+        function doroot() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = Math.sqrt(n1)
             document.getElementById('result').innerHTML = result;
         }
     </script>
