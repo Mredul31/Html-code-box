@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="A" style="background-color: burlywood;">
+        <label for=""><b>number1</b></label>
+        <input type="text" id="number1" style="background-color: aqua;"><br><br>
+
+        <label for=""><b>number2</b></label>
+        <input type="text" id="number2" style="background-color: #cc80cc;"><br>
+
+        <button id="doSum" style="background-color:#cc80cc;" onclick="doSum()">+</button>
+        <button id="doSub" style="background-color: aqua;" onclick="doSub()">-</button>
+        <button id="doMul" style="background-color: #cc80cc;" onclick="doMul()">x</button>
+        <button id="div" style="background-color: blue;" onclick="doDiv()">/</button>
+        <button id="div" style="background-color:aqua;" onclick="doper()">%</button><br>
+        <hr>
+
+        <label for=""><b>result:</b></label><span id="result">0</span>
+
+    </div>
+    <script>
+        function doSum() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = n1 + n2;
+            document.getElementById('result').innerHTML = result;
+        }
+        function doSub() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = n1 - n2;
+            document.getElementById('result').innerHTML = result;
+        }
+        function doMul() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = n1 * n2;
+            document.getElementById('result').innerHTML = result;
+        }
+        function doDiv() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = n1 / n2;
+            document.getElementById('result').innerHTML = result;
+        }
+        function doper() {
+
+            let n1 = Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let result = n1 * n2 / 100;
+            document.getElementById('result').innerHTML = result;
+        }
+    </script>
+
+
+
+
+
+</body>
+
+</html>
