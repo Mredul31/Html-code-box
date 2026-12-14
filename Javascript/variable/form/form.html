@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Name</label>
+    <input type="text" id="name" placeholder="Full Name" oninput="checkname">
+    <small id="nameinfo"></small> <br>
+
+    <label for="">Email</label>
+    <input type="text" id="email" placeholder="example@email.com" oninput="checkname">
+    <small id="nameinfo"></small> <br>
+
+    <label for="">Password</label>
+    <input type="password" id="password"> <br>
+
+
+    <script>
+
+        let email= document.getElementById('email').value;
+        let password= document.getElementById('password').value;
+
+
+        function checkname(){
+            let name= document.getElementById('name').value
+            let info= document.getElementById('nameInfo').value
+
+
+            if(name.length==0){
+                let message="Name must be not empty";
+                info.innerHTMl=message
+                info.style.color="red"
+
+
+
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+    </script>
+   
+
+
+
+
+
+</body>
+</html>
