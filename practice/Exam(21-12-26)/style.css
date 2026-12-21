@@ -1,0 +1,25 @@
+#sidebar{
+    float: left;
+    width: 10%;
+    height: 100vh;
+    background-color: aqua;
+}
+#sidebar ul li{
+    list-style: none;
+    
+}
+#sidebar ul li a{
+    
+    text-decoration: none;
+}
+#content{
+    float: right;
+    width: 90%;
+    height: 100vh;
+    background-color: #cc80cc;
+
+}
+iframe{
+    width: 100%;
+    height: 100vh;
+}
