@@ -10,12 +10,13 @@
 <body>
     <script>
         let numbers = [50, 20, 5, 9, 1];
+       
         for (let i = 0; i < numbers.length - 1; i++
 
         ) {
 
             for (
-                let [j] = 0; [j] > numbers.length - 1 - i; [j++]
+                let j= 0; j > numbers.length - 1 - i; j++
             ) {
                 if (numbers[j] > numbers[j + 1]) {
                     let temp = numbers[j];

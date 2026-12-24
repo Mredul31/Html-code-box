@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+    <label for="">NAME</label>
+    <input type="text" placeholder="Full name" id="name" oninput="checkName()"><small id="nameInfo"></small>
+    <br> 
+
+    <label for="">Email</label>
+    <input type="text" placeholder="example@gmail.com" id="email" oninput="checkEmail()"><small id="emailinfo"></small>
+    <br> 
+
+
+    <label for="">Password</label>
+    <input type="text" placeholder="password" id="password" oninput="checkPassword()"> 
+    <button type="button" id="toggleBtn" onclick="seeEyeButton()">Show</button>
+    <small id="passwordinfo"></small>
+    <br> 
+    
+
+    <script>
+
+        function checkName(){
+            let name = document.getElementById('name') .value;
+            let info = document.getElementById('nameInfo');
+            if(name.length == 0){
+                let message = "Name must not be Empty";
+                info.innerHTML =message;
+                info.style.color ="red";
+                info.style.fontSize = "15px";
+            }
+
+            else if(!(name.length >=4 && name.length<=30)){
+                let message = "Name must be between 4 to 30 character";
+                info.innerHTML =message;
+                info.style.color ="red";
+                info.style.fontSize = "15px";
+            
+            }
+
+            else {
+                info.innerHTML ="";
+                naInfo.innerHTML =document.getElementById('naInfo');
+                naInfo.innerHTML ="✔️ Valid ";
+                naInfo.style.color  ="Green";
+
+            }
+        }
+
+    </script>
+</body>
+</html>
