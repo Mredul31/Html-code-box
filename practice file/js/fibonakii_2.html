@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let userInput=Number(prompt("Enter limit"));
+        let firstNumber = 0;
+        let secondNumber = 1;
+        document.write(firstNumber+"<br>");
+        document.write(secondNumber+"<br>");
+         for(let i=1;i<=userInput;i++){
+            let thirdNumber = firstNumber + secondNumber ; //o 1 =0+1=1  
+                                                            //first number=second number(1)
+                                                            //second number = third numbrr(2)
+
+                                                            //loop 2;
+                                                             //first number = second number(2)
+                                                             //second number = third number (3)
+
+                                                              //loop 3
+                                                             //first number = second number(3)
+                                                             //second number = third number (5)
+
+                                                              //loop 4
+                                                             //first number = second number(5)
+                                                             //second number = third number (8)
+
+                                                              //loop 5
+                                                             //first number = second number(8)
+                                                             //second number = third number (13)
+
+                                                              //loop 6
+                                                             //first number = second number(13)
+                                                             //second number = third number (21)
+            firstNumber=secondNumber;
+            secondNumber=thirdNumber;
+
+            document.write(thirdNumber + "<br>");
+         }
+
+
+
+    </script>
+</body>
+</html>

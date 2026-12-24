@@ -9,13 +9,22 @@
 
 <body>
     <script>
-        let username = prompt("Enter a name")
-        if (username=java) {
-            let
+        let userName = prompt("Enter user name");
+        if (userName == "java") {
+
+            let password = prompt("Enter user password ");
+
+            if (password == 1234) {
+                document.write("welcome " + userName);
+            }
+            else {
+                document.write("password invalid");
+            }
 
         }
-        else {
 
+        else {
+            document.write("username inavlid");
         }
     </script>
 </body>
