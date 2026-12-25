@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <span id="result"></span>
+    <script>
+        let userInput = Number(prompt("pls enter your age"))
+
+        if(userInput <18   ){
+            document.getElementById('result')="no voter"
+        }
+
+        else if (userInput >18){
+            document.getElementById('result')="voter"
+        }
+        else if (userInput <100){
+            document.getElementById('result')="voter"
+        }
+
+    </script>
+</body>
+</html>

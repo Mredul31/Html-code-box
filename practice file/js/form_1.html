@@ -1,57 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-  
+
     <label for="">NAME</label>
-    <input type="text" placeholder="Full name" id="name" oninput="checkName()"><small id="nameInfo"></small>
-    <br> 
+    <input type="text" placeholder="Full name" id="name" oninput="checkName()"><small id="naInfo"></small>
+    <br>
 
     <label for="">Email</label>
-    <input type="text" placeholder="example@gmail.com" id="email" oninput="checkEmail()"><small id="emailinfo"></small>
-    <br> 
+    <input type="email" placeholder="example@gmail.com" id="email" oninput="checkEmail()"><small id="emailInfo"></small>
+    <br>
 
 
     <label for="">Password</label>
-    <input type="text" placeholder="password" id="password" oninput="checkPassword()"> 
+    <input type="password" placeholder="password" id="password" oninput="checkPassword()">
     <button type="button" id="toggleBtn" onclick="seeEyeButton()">Show</button>
-    <small id="passwordinfo"></small>
-    <br> 
-    
+    <small id="passwordInfo"></small>
+    <br>
+
 
     <script>
 
-        function checkName(){
-            let name = document.getElementById('name') .value;
+        function checkName() {
+            let name = document.getElementById('name').value;
             let info = document.getElementById('nameInfo');
-            if(name.length == 0){
+            if (name.length == 0) {
                 let message = "Name must not be Empty";
-                info.innerHTML =message;
-                info.style.color ="red";
+                info.innerHTML = message;
+                info.style.color = "red";
                 info.style.fontSize = "15px";
             }
 
-            else if(!(name.length >=4 && name.length<=30)){
+            else if (!(name.length >= 4 && name.length <= 30)) {
                 let message = "Name must be between 4 to 30 character";
-                info.innerHTML =message;
-                info.style.color ="red";
+                info.innerHTML = message;
+                info.style.color = "red";
                 info.style.fontSize = "15px";
-            
+
             }
 
             else {
-                info.innerHTML ="";
-                naInfo.innerHTML =document.getElementById('naInfo');
-                naInfo.innerHTML ="✔️ Valid ";
-                naInfo.style.color  ="Green";
+                info.innerHTML = "";
+                naInfo.innerHTML = document.getElementById('naInfo');
+                naInfo.innerHTML = "✔️ Valid ";
+                naInfo.style.color = "Green";
 
             }
         }
 
+
+        function checkEmail() {
+            let email = document.getElementById('email').value;
+            let info = document.getElementById('emailInfo').value;
+
+
+            let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
+            if (email.length == 0) {
+                info.innerHTML = "❌";
+                info.style.color = "red";
+
+            }
+
+            else if (!pattern.test(email)) {
+                info.innerHTML = " ❌";
+                info.style.color = "red";
+
+            }
+
+            else {
+                innerHTML = "✔️";
+                info.color = " green"
+            }
+        }
+
+        function checkpassword() {
+            let password = document.getElementById('password');
+            let pattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+
+            let info = document.getElementById('passwordInfo')
+
+            let minLength = 8;
+            let hasUpper = /[A-Z]/;
+            let hasLower = /[a-z]/;
+            let hasNumber = /\d/;
+            let hasSpecial = /[@$!%*?&]/;
+        
+
+        if (!hasLowercase.test(password) ) { 
+            info.innerHTML =" No Lower Case";
+            info.style.color = "red"
+        }
+       else if (!hasUppercase.test(password) ) { 
+            info.innerHTML =" No Upper Case";
+            info.style.color = "red"
+        }
+       else if (!hasNumbercase.test(password ) ){ 
+            info.innerHTML =" No Number";
+            info.style.color = "red"
+        }
+       else if (!hasSpecialcase.test(password) ) { 
+            info.innerHTML =" No Special Case";
+            info.style.color = "red"
+        }
+
+        else{
+            info.innerHTML ="✔️";
+            info.style.color ="red"
+        }
+        }
+
     </script>
 </body>
+
 </html>
