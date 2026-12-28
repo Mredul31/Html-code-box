@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let userInput =prompt("Enter your email");
+        let pattern =/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/ ;
+
+        if (pattern.test( userInput)){
+            document.write("Email is valid");
+        }
+        else {
+
+            document.write("Email is wrong");
+        }
+            
+    </script>
+</body>
+
+</html>

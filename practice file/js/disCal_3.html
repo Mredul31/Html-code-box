@@ -23,7 +23,7 @@
     <input type="text" name="" id="discountpersentage" oninput="calculatePersentage()">
     <br> <br>
 
-    <label for="" id="discountamount">Discount Amount 0</label >
+    <label for="" id="discountamount">Discount Amount 0</label>
     <br> <br>
 
 
@@ -48,8 +48,8 @@
             let totalprice = document.getElementById('totalprice').value;
             let discountpersentage = document.getElementById('discountpersentage').value;
             let totalpriceAfterdiscount = document.getElementById('totalpriceAfterdiscount').value;
-
             let disamount = totalprice * ('discountpersentage/100');
+
             document.getElementById('discountamount').innerHTML = "Discount Amount:" = + disamount;
             document.getElementById('totalpriceAfterdiscount').value = totalprice - disamount;
 
