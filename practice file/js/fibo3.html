@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let userInput = Number(prompt("pls enter number"));
+        let firstNumber = 0;
+        let seconNumber = 1;
+        document.write(firstNumber + "<br>");
+        document.write(seconNumber + "<br>");
+
+        for (i = 3; i <= userInput; i++) {
+            let thirdNumber = firstNumber + seconNumber;
+            firstNumber = seconNumber;
+            seconNumber = thirdNumber;
+            document.write(thirdNumber + "<br>");
+        }
+    </script>
+</body>
+
+</html>
