@@ -8,59 +8,74 @@
 </head>
 
 <body>
-    <label for="">Name</label>
-    <input type="text" name="" id="name">
-    <br> <br>
-    <label for="">Contact</label>
-    <input type="text" name="" id="contact">
-    <br> <br>
-    <label for="">Remarks</label>
-    <input type="text" name="" id="remarks">
-    <br> <br>
-    <label for="">Location</label>
-    <select name="" id="">
-        <option value="Mohammadpur">Mohammadpur</option>
-        <option value="Dhanmondi">Dhanmondi</option>
-        <option value="Agargaon">Agargaon</option>
-    </select> <br>
+    <form action="" id="regFrom">
+        <label for="">Name</label>
+        <input type="text" name="" id="name">
+        <br> <br>
+        <label for="">Contact</label>
+        <input type="text" name="" id="contact">
+        <br> <br>
+        <label for="">Remarks</label>
+        <input type="text" name="" id="remarks">
+        <br> <br>
+        <label for="">Location</label>
+        <select name="" id="location">
+            <option value="Mohammadpur">Mohammadpur</option>
+            <option value="Dhanmondi">Dhanmondi</option>
+            <option value="Agargaon">Agargaon</option>
+        </select> <br>
 
-    <label for="">Gender</label>
-    <input type="radio" value="Male">Male
-    <input type="radio" value="Female">Female
-    <input type="radio" value="Others">Others
-    <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <input type="radio" name="gender" value="Others">Others
+        <br><br>
 
-    <label for="">Subject</label>
-    <input type="checkbox" name="" value="SSC">SSC
-    <input type="checkbox" name="" value="HSC">HSC
-    <input type="checkbox" name="" value="JEE">JEE
-    <br>
+        <label for="">Subject</label>
+        <input type="checkbox" name="" value="SSC">SSC
+        <input type="checkbox" name="" value="HSC">HSC
+        <input type="checkbox" name="" value="JEE">JEE
+        <br>
 
-    <input type="submit" name="" value="submit">
-    <input type="reset" name="" value="Reset">
+        <input type="submit" name="" value="submit">
+        <input type="reset" name="" value="Reset">
+
+    </form>
     <script>
 
-        function formData(event) {
-            event.prevent
+        function fromData(event) {
+            event.preventDefault();
 
             const name = document.getElementById('name').value;
             const contact = document.getElementById('contact').value;
             const remarks = document.getElementById('remarks').value;
-            const Location = document.getElementById('Location').value;
+            let location = document.getElementById('location').value;
 
-            let gender = document.querySelector('input[type=radio]:checked').value;
-            let sub = [];
-            let Subject = document.querySelectorAll('subject.join[type=checkbox]:checked').value;
+            const gender = document.querySelector('input[type=radio]:checked').value;
+            let sub = document.querySelectorAll('input[type=checkbox]:checked');
+            let subject = [];
+            for (let i = 0; i < sub.length; i++) {
+                subject.push(sub[i].value);
+            }
+            
 
-            let newWindow = window.open('', "_blank").value;
-            newWindow.document.write('')
+            let output = "Name:" + name + "\n" +
+                "Contact:" + contact + "\n" +
+                "Remarks:" + remarks + "\n" +
+                "Gender:" + gender + "\n" +
+                "Location:" + location + "\n" +
+                "Subject:" + subject.join(",") + "\n";
+
+            let newWindow = window.open('', "_blank");
+            newWindow.document.write('<pre>' + output + '</pre>');
 
 
 
-            document.getElementById('regfrom').value
-            addEventListener('submit', 'fromData')
 
         }
+       let from = document.getElementById('regFrom');
+        from.addEventListener('submit', fromData);
+
     </script>
 
 </body>
