@@ -9,17 +9,30 @@
 
 <body>
     <script>
-        let size = prompt("Enter the size");
-        var myArray = [];
-        for (let i = 0; i < size; i++) {
-            let userInput = prompt("Enter Item value for no" + (i + 1));
-            myArray[i] = userInput
+        // let userInput = Number(prompt("pls enter number"));
+        // let counter = 0;
+        // for(let i=0; i<=){}
+
+
+
+
+        let Numbers = [20, 45, 23, 454, 144, 34];
+
+        for (let i = 0; i < Numbers.length - 1; i++) {
+
+            for (let j = 0; j < Numbers.length - 1 - i; j++) {
+
+                if (Numbers[j] > Numbers[j + 1]) {
+
+                    let temp = Numbers[j];
+                    Numbers[j] = Numbers[j + 1];
+                    Numbers[j + 1] = temp;
+                }
+            }
         }
 
-        document.write(myArray)
+        document.write(Numbers);
     </script>
-
-
 </body>
 
 </html>
