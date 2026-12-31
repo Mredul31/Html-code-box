@@ -22,7 +22,7 @@
         <br><br>
         <label for="">Gender</label>
         <input type="radio" name="gender" value="Male">Male
-        <input type="radio" name="gender" value="Female">Feale
+        <input type="radio" name="gender" value="Female">Female
         <input type="radio" name="gender" value="Others">Others
         <br><br>
 
@@ -31,8 +31,9 @@
             <option value="Dhaka">Dhaka</option>
             <option value="Dinajpur">Dinajpur</option>
             <option value="Rangpur">Rangpur</option>
-            <br> <br>
+            
         </select>
+        <br> <br>
 
         <label for="">Subject</label>
         <input type="checkbox" name="" value="SSC">SSC
@@ -46,35 +47,35 @@
 
     <script>
         function fromData(event) {
-            from.preventDefault()
+            event.preventDefault();
 
             const name = document.getElementById('name').value;
             const contact = document.getElementById('contact').value;
             const remarks = document.getElementById('remarks').value;
-            let location = document.getElementById('location').value;
-            const gender = document.querySelector('input[type = radio]: checked').value;
-         
-            let sub = document.querySelectorAll('input[type = checkbox]: checked')
-               let subject = [];
-               for(let i=0; i<subject.length; i++){
+            const location = document.getElementById('location').value;
+            const gender = document.querySelector('input[type=radio]:checked').value;
 
-               }
-            
+            let sub = document.querySelectorAll('input[type=checkbox]:checked');
+            let subject = [];
+            for (let i = 0; i < sub.length; i++) {
+                subject.push(sub[i].value);
+            }
+
 
             let output = "Name:" + name + "<br>" +
-                "Contact" + contact + "<br>" +
-                "Remarks" + remarks + "<br>" +
-                "Location" + location + "<br>" +
-                "Gender" + gender + "<br>" +
-                "Subject" + sub.join(",") + "<br>";
+                "Contact:" + contact + "<br>" +
+                "Remarks:" + remarks + "<br>" +
+                "Location:" + location + "<br>" +
+                "Gender:" + gender + "<br>" +
+                "Subject:" + subject.join(",") + "<br>";
 
-            let newWindow = window.open(",", "_blank");
-            newWindow.open = document.getElementById('newwindow');
+            let newWindow = window.open("", "_blank");
+            newWindow.document.write('<pre>' + output +'</pre>');
 
         }
 
-        let from = document.getElementById('regFrom')
-        from.addEventListener('submit',fromData )
+        let from = document.getElementById('regFrom');
+        from.addEventListener('submit', fromData);
 
 
     </script>
