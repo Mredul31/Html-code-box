@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" id="regFrom">
+        <label for="">Name</label>
+        <input type="text" name="" id="name">
+        <br><br>
+
+        <label for="">Contact</label>
+        <input type="text" name="" id="contact">
+        <br><br>
+
+        <label for="">Remarks</label>
+        <input type="text" name="" id="remarks">
+        <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Feale
+        <input type="radio" name="gender" value="Others">Others
+        <br><br>
+
+        <label for="">Location</label>
+        <select name="" id="location">
+            <option value="Dhaka">Dhaka</option>
+            <option value="Dinajpur">Dinajpur</option>
+            <option value="Rangpur">Rangpur</option>
+            <br> <br>
+        </select>
+
+        <label for="">Subject</label>
+        <input type="checkbox" name="" value="SSC">SSC
+        <input type="checkbox" name="" value="HSC">HSC
+        <input type="checkbox" name="" value="JEE">JEE
+        <br><br>
+        <input type="submit" name="" value="Submit">
+        <input type="reset" name="" value="Reset">
+    </form>
+
+
+    <script>
+        function fromData(event) {
+            from.preventDefault()
+
+            const name = document.getElementById('name').value;
+            const contact = document.getElementById('contact').value;
+            const remarks = document.getElementById('remarks').value;
+            let location = document.getElementById('location').value;
+            const gender = document.querySelector('input[type = radio]: checked').value;
+         
+            let sub = document.querySelectorAll('input[type = checkbox]: checked')
+               let subject = [];
+               for(let i=0; i<subject.length; i++){
+
+               }
+            
+
+            let output = "Name:" + name + "<br>" +
+                "Contact" + contact + "<br>" +
+                "Remarks" + remarks + "<br>" +
+                "Location" + location + "<br>" +
+                "Gender" + gender + "<br>" +
+                "Subject" + sub.join(",") + "<br>";
+
+            let newWindow = window.open(",", "_blank");
+            newWindow.open = document.getElementById('newwindow');
+
+        }
+
+        let from = document.getElementById('regFrom')
+        from.addEventListener('submit',fromData )
+
+
+    </script>
+</body>
+
+</html>
