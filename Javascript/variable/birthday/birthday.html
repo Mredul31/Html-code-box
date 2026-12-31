@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="birthday.css">
+</head>
+
+<body>
+
+    <button onclick="showSurprise()">
+        🎁 Click for Your Surprise
+    </button>
+
+    <div class="message" id="message">
+        <h1>🎉 Surprise! 🎉</h1>
+        <div style="font-size:70px">🎂💖🎈</div>
+
+        <h2>You Are Special! ❤️</h2>
+
+        <p>
+            May Allah bless you with endless happiness.
+            May all your dreams come true!
+        </p>
+
+        <h2>Happy Birthday Once Again! 🥰</h2>
+    </div>
+
+
+
+
+    <script>
+        function showSurprise() {
+
+            let message = document.getElementById("message");
+
+            message.classList.add("show");
+
+            createConfetti();
+
+            // Button hide
+            document.querySelector("button").style.display = "none";
+
+            // Surprise message পর্যন্ত scroll
+            message.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+        }
+
+        function createConfetti() {
+
+            let colors = [
+                "red", "yellow", "blue",
+                "pink", "purple", "orange"
+            ];
+
+            for (let i = 0; i < 150; i++) {
+
+                let item = document.createElement("div");
+
+                item.className = "confetti";
+
+                item.style.left = Math.random() * 100 + "vw";
+
+                item.style.background =
+                    colors[Math.floor(Math.random() * colors.length)];
+
+                item.style.animationDelay =
+                    Math.random() * 2 + "s";
+
+                document.body.appendChild(item);
+
+                setTimeout(() => item.remove(), 6000);
+            }
+        }
+    </script>
+</body>
+
+</html>
